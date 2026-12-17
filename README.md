@@ -8,13 +8,13 @@ I'm a Software Engineering student at the **University of Stirling**, based in t
 
 <p align="left">
   <a href="https://muhammad-hadi-portfolio-kappa.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-3478F6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-View%20Portfolio-3478F6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
   </a>
   <a href="mailto:mh9533333@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-9164F5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+    <img src="https://img.shields.io/badge/Contact%20Me-Send%20an%20Email-9164F5?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Me">
   </a>
   <a href="https://github.com/DarkKernel-sudo">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-View%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
 
@@ -61,7 +61,7 @@ A fashion e-commerce demonstration featuring product browsing, product details, 
 
 **Status:** Demo project
 
-### [AEVYRON](https://github.com/DarkKernel-sudo)
+### AEVYRON
 An early-stage technology venture exploring AI, software development, and digital solutions.
 
 **Status:** In development
@@ -92,9 +92,9 @@ A website project for an air-conditioning systems and maintenance business.
 
 I'm always interested in technology, creative ideas, and opportunities to build something meaningful.
 
-- **Portfolio:** https://muhammad-hadi-portfolio-kappa.vercel.app/
-- **GitHub:** https://github.com/DarkKernel-sudo
-- **Email:** mh9533333@gmail.com
+- **Portfolio:** [View my portfolio](https://muhammad-hadi-portfolio-kappa.vercel.app/)
+- **GitHub:** [DarkKernel-sudo](https://github.com/DarkKernel-sudo)
+- **Email:** [mh9533333@gmail.com](mailto:mh9533333@gmail.com)
 
 ---
 
