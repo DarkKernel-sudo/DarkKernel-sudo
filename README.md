@@ -8,13 +8,13 @@ I'm a Software Engineering student at the **University of Stirling**, based in t
 
 <p align="left">
   <a href="https://muhammad-hadi-portfolio-kappa.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-View%20Portfolio-3478F6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+    <img src="https://img.shields.io/badge/PORTFOLIO-3478F6?style=for-the-badge" alt="Portfolio">
   </a>
   <a href="mailto:mh9533333@gmail.com">
-    <img src="https://img.shields.io/badge/Contact%20Me-Send%20an%20Email-9164F5?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Me">
+    <img src="https://img.shields.io/badge/CONTACT%20ME-9164F5?style=for-the-badge" alt="Contact Me">
   </a>
   <a href="https://github.com/DarkKernel-sudo">
-    <img src="https://img.shields.io/badge/GitHub-View%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    <img src="https://img.shields.io/badge/GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
 
